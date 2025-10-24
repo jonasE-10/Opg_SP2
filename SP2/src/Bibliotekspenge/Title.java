@@ -12,9 +12,8 @@ public abstract class Title {
     public double calculateRoyalty(){
         return calculatePoints()*RATE;
     }
-    protected double calculatePoints(){
-        return 0;
-    }
+    protected abstract double calculatePoints();
+
     protected double convertLiteratureType(){
         try {
             if (literatureType == "BI"){
